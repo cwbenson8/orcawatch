@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Audio & temp files
+*.wav
+*.flac
+*.mp3
+*.aif
+*.aiff
+/tmp/
+orca-detector/
+
+# orcAI outputs
+*_predicted.txt
+*_predicted_filtered.txt
+*_confirmed.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# GCP / credentials
+*.json
+!backend/requirements.txt
+service-account*.json
+gcloud/
+
+# Logs
+*.log
